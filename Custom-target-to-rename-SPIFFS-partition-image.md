@@ -1,4 +1,5 @@
 ```
+set(PROJECT_NAME "some_project")
 set(PROJECT_VER "1.0.0b")
 set(SPIFFS_PARTITION_NAME "spiffs")
 set(SPIFFS_PARTITION_DIR "spiffs_data")
