@@ -1,9 +1,8 @@
-`set(PROJECT_NAME "some_proect")`
-`set(PROJECT_VER "1.0.0b")`
-`set(SPIFFS_PARTITION_NAME "spiffs")`
-`set(SPIFFS_PARTITION_DIR "spiffs_data")`
+```set(PROJECT_NAME "some_proect")
+set(PROJECT_VER "1.0.0b")
+set(SPIFFS_PARTITION_NAME "spiffs")
+set(SPIFFS_PARTITION_DIR "spiffs_data")
 
-```
 # Custom target to copy ELF, BIN, MAP files to custom filenames after build
 add_custom_target(after_gen_project_binary ALL
     DEPENDS gen_project_binary
