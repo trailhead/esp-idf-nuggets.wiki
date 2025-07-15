@@ -5,6 +5,8 @@ set(SPIFFS_PARTITION_DIR "spiffs_data")
 
 set(OUTPUT_NAME "${PROJECT_NAME}_${PROJECT_VER}")
 
+project(${PROJECT_NAME})
+
 spiffs_create_partition_image(${SPIFFS_PARTITION_NAME} ${SPIFFS_PARTITION_DIR} FLASH_IN_PROJECT)
 
 set(spiffs_bin_target "spiffs_${SPIFFS_PARTITION_NAME}_bin")
